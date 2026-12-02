@@ -1,25 +1,14 @@
 {
-  "updated_at": "2026-11-30T19:43:17+08:00",
+  "updated_at": "2026-12-03T00:51:48+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
-    "total": 73,
-    "nasdaq100": 53,
-    "sp500": 20,
+    "total": 71,
+    "nasdaq100": 52,
+    "sp500": 19,
     "otc_buyable": 21,
-    "changes": 2
+    "changes": 0
   },
-  "changes": [
-    {
-      "code": "000834",
-      "name": "大成纳斯达克100ETF联接(QDII)A",
-      "change": "down"
-    },
-    {
-      "code": "008971",
-      "name": "大成纳斯达克100ETF联接(QDII)C",
-      "change": "down"
-    }
-  ],
+  "changes": [],
   "funds": [
     {
       "index": "标普500",
@@ -203,18 +192,6 @@
     },
     {
       "index": "标普500",
-      "code": "161125",
-      "name": "易方达标普500指数人民币A",
-      "status": "暂停",
-      "agency": 0,
-      "direct": 0,
-      "type": "场外",
-      "share": "A",
-      "channel_note": "公告明确暂停申购",
-      "change": "same"
-    },
-    {
-      "index": "标普500",
       "code": "159612",
       "name": "标普500ETF国泰",
       "status": "场内",
@@ -271,7 +248,7 @@
       "type": "场外",
       "share": "A",
       "channel_note": "代销（第三方平台）5元；大成直销（官网/APP）50元",
-      "change": "down"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -283,7 +260,7 @@
       "type": "场外",
       "share": "C",
       "channel_note": "代销（第三方平台）5元；大成直销（官网/APP）50元",
-      "change": "down"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -726,18 +703,6 @@
       "direct": 0,
       "type": "场外",
       "share": "—",
-      "channel_note": "公告明确暂停申购",
-      "change": "same"
-    },
-    {
-      "index": "纳斯达克100",
-      "code": "161130",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
-      "status": "暂停",
-      "agency": 0,
-      "direct": 0,
-      "type": "场外",
-      "share": "F",
       "channel_note": "公告明确暂停申购",
       "change": "same"
     },
