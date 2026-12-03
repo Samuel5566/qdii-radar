@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-03T00:51:48+08:00",
+  "updated_at": "2026-12-04T02:51:45+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
-    "total": 71,
-    "nasdaq100": 52,
-    "sp500": 19,
+    "total": 73,
+    "nasdaq100": 53,
+    "sp500": 20,
     "otc_buyable": 21,
     "changes": 0
   },
@@ -189,6 +189,18 @@
       "share": "A",
       "channel_note": "公告明确暂停申购",
       "change": "same"
+    },
+    {
+      "index": "标普500",
+      "code": "161125",
+      "name": "易方达标普500指数人民币A",
+      "status": "暂停",
+      "agency": 0,
+      "direct": 0,
+      "type": "场外",
+      "share": "A",
+      "channel_note": "公告明确暂停申购",
+      "change": "new"
     },
     {
       "index": "标普500",
@@ -705,6 +717,18 @@
       "share": "—",
       "channel_note": "公告明确暂停申购",
       "change": "same"
+    },
+    {
+      "index": "纳斯达克100",
+      "code": "161130",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
+      "status": "暂停",
+      "agency": 0,
+      "direct": 0,
+      "type": "场外",
+      "share": "F",
+      "channel_note": "公告明确暂停申购",
+      "change": "new"
     },
     {
       "index": "纳斯达克100",
