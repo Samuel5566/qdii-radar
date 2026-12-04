@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-04T02:51:45+08:00",
+  "updated_at": "2026-12-04T17:57:12+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
-    "total": 73,
-    "nasdaq100": 53,
+    "total": 75,
+    "nasdaq100": 55,
     "sp500": 20,
     "otc_buyable": 21,
     "changes": 0
@@ -200,7 +200,7 @@
       "type": "场外",
       "share": "A",
       "channel_note": "公告明确暂停申购",
-      "change": "new"
+      "change": "same"
     },
     {
       "index": "标普500",
@@ -696,6 +696,30 @@
     },
     {
       "index": "纳斯达克100",
+      "code": "030574",
+      "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
+      "status": "暂停",
+      "agency": 0,
+      "direct": 0,
+      "type": "场外",
+      "share": "I",
+      "channel_note": "公告明确暂停申购",
+      "change": "new"
+    },
+    {
+      "index": "纳斯达克100",
+      "code": "030959",
+      "name": "广发纳斯达克100ETF联接人民币(QDII)T",
+      "status": "暂停",
+      "agency": 0,
+      "direct": 0,
+      "type": "场外",
+      "share": "I",
+      "channel_note": "公告明确暂停申购",
+      "change": "new"
+    },
+    {
+      "index": "纳斯达克100",
       "code": "040046",
       "name": "华安纳斯达克100ETF联接(QDII)A",
       "status": "暂停",
@@ -728,7 +752,7 @@
       "type": "场外",
       "share": "F",
       "channel_note": "公告明确暂停申购",
-      "change": "new"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
