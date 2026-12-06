@@ -1,14 +1,30 @@
 {
-  "updated_at": "2026-12-06T09:44:22+08:00",
+  "updated_at": "2026-12-06T18:29:05+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
     "total": 75,
     "nasdaq100": 55,
     "sp500": 20,
-    "otc_buyable": 21,
-    "changes": 0
+    "otc_buyable": 24,
+    "changes": 3
   },
-  "changes": [],
+  "changes": [
+    {
+      "code": "006479",
+      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+      "change": "status"
+    },
+    {
+      "code": "021778",
+      "name": "广发纳指100ETF联接(QDII)人民币F",
+      "change": "status"
+    },
+    {
+      "code": "270042",
+      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+      "change": "status"
+    }
+  ],
   "funds": [
     {
       "index": "标普500",
@@ -264,6 +280,18 @@
     },
     {
       "index": "纳斯达克100",
+      "code": "006479",
+      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+      "status": "限购",
+      "agency": 5,
+      "direct": 0,
+      "type": "场外",
+      "share": "C",
+      "channel_note": "—",
+      "change": "status"
+    },
+    {
+      "index": "纳斯达克100",
       "code": "008971",
       "name": "大成纳斯达克100ETF联接(QDII)C",
       "status": "限购",
@@ -420,6 +448,18 @@
     },
     {
       "index": "纳斯达克100",
+      "code": "021778",
+      "name": "广发纳指100ETF联接(QDII)人民币F",
+      "status": "限购",
+      "agency": 0,
+      "direct": 200,
+      "type": "场外",
+      "share": "F",
+      "channel_note": "—",
+      "change": "status"
+    },
+    {
+      "index": "纳斯达克100",
       "code": "022664",
       "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)I",
       "status": "限购",
@@ -444,6 +484,18 @@
     },
     {
       "index": "纳斯达克100",
+      "code": "270042",
+      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+      "status": "限购",
+      "agency": 5,
+      "direct": 0,
+      "type": "场外",
+      "share": "A",
+      "channel_note": "—",
+      "change": "status"
+    },
+    {
+      "index": "纳斯达克100",
       "code": "539001",
       "name": "建信纳斯达克100指数(QDII)A人民币",
       "status": "限购",
@@ -452,18 +504,6 @@
       "type": "场外",
       "share": "A",
       "channel_note": "代销（第三方平台）10元；建信直销（官网/APP）50元",
-      "change": "same"
-    },
-    {
-      "index": "纳斯达克100",
-      "code": "006479",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
-      "status": "暂停",
-      "agency": 0,
-      "direct": 0,
-      "type": "场外",
-      "share": "C",
-      "channel_note": "公告明确暂停申购",
       "change": "same"
     },
     {
@@ -648,18 +688,6 @@
     },
     {
       "index": "纳斯达克100",
-      "code": "021778",
-      "name": "广发纳指100ETF联接(QDII)人民币F",
-      "status": "暂停",
-      "agency": 0,
-      "direct": 0,
-      "type": "场外",
-      "share": "F",
-      "channel_note": "公告明确暂停申购",
-      "change": "same"
-    },
-    {
-      "index": "纳斯达克100",
       "code": "021838",
       "name": "嘉实纳斯达克100ETF发起联接(QDII)I人民币",
       "status": "暂停",
@@ -751,18 +779,6 @@
       "direct": 0,
       "type": "场外",
       "share": "F",
-      "channel_note": "公告明确暂停申购",
-      "change": "same"
-    },
-    {
-      "index": "纳斯达克100",
-      "code": "270042",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
-      "status": "暂停",
-      "agency": 0,
-      "direct": 0,
-      "type": "场外",
-      "share": "A",
       "channel_note": "公告明确暂停申购",
       "change": "same"
     },
