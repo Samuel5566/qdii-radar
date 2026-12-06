@@ -1,30 +1,14 @@
 {
-  "updated_at": "2026-12-06T18:29:05+08:00",
+  "updated_at": "2026-12-07T03:19:53+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
     "total": 75,
     "nasdaq100": 55,
     "sp500": 20,
     "otc_buyable": 24,
-    "changes": 3
+    "changes": 0
   },
-  "changes": [
-    {
-      "code": "006479",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
-      "change": "status"
-    },
-    {
-      "code": "021778",
-      "name": "广发纳指100ETF联接(QDII)人民币F",
-      "change": "status"
-    },
-    {
-      "code": "270042",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
-      "change": "status"
-    }
-  ],
+  "changes": [],
   "funds": [
     {
       "index": "标普500",
@@ -288,7 +272,7 @@
       "type": "场外",
       "share": "C",
       "channel_note": "—",
-      "change": "status"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -456,7 +440,7 @@
       "type": "场外",
       "share": "F",
       "channel_note": "—",
-      "change": "status"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -492,7 +476,7 @@
       "type": "场外",
       "share": "A",
       "channel_note": "—",
-      "change": "status"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
