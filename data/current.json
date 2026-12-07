@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-07T03:19:53+08:00",
+  "updated_at": "2026-12-07T09:54:35+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
-    "total": 75,
-    "nasdaq100": 55,
+    "total": 76,
+    "nasdaq100": 56,
     "sp500": 20,
-    "otc_buyable": 24,
+    "otc_buyable": 25,
     "changes": 0
   },
   "changes": [],
@@ -223,7 +223,7 @@
       "direct": 0,
       "type": "场内ETF",
       "share": "ETF",
-      "channel_note": "节假日限期暂停，2026-11-26起至2026-11-27",
+      "channel_note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎",
       "change": "same"
     },
     {
@@ -465,6 +465,18 @@
       "share": "D",
       "channel_note": "—",
       "change": "same"
+    },
+    {
+      "index": "纳斯达克100",
+      "code": "032048",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)T",
+      "status": "限购",
+      "agency": 5,
+      "direct": 0,
+      "type": "场外",
+      "share": "I",
+      "channel_note": "—",
+      "change": "new"
     },
     {
       "index": "纳斯达克100",
@@ -847,7 +859,7 @@
       "direct": 0,
       "type": "场内ETF",
       "share": "ETF",
-      "channel_note": "—",
+      "channel_note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎",
       "change": "same"
     },
     {
@@ -883,7 +895,7 @@
       "direct": 0,
       "type": "场内ETF",
       "share": "ETF",
-      "channel_note": "节假日限期暂停，2026-11-26起至2026-11-27",
+      "channel_note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎",
       "change": "same"
     },
     {
