@@ -1,20 +1,14 @@
 {
-  "updated_at": "2026-12-14T09:01:32+08:00",
+  "updated_at": "2026-12-14T23:44:31+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
     "total": 77,
     "nasdaq100": 57,
     "sp500": 20,
     "otc_buyable": 27,
-    "changes": 1
+    "changes": 0
   },
-  "changes": [
-    {
-      "code": "160213",
-      "name": "国泰纳斯达克100指数",
-      "change": "status"
-    }
-  ],
+  "changes": [],
   "funds": [
     {
       "index": "标普500",
@@ -482,7 +476,7 @@
       "type": "场外",
       "share": "I",
       "channel_note": "代销（第三方平台）10元；建信直销（官网/APP）50元",
-      "change": "new"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -506,7 +500,7 @@
       "type": "场外",
       "share": "—",
       "channel_note": "—",
-      "change": "status"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
