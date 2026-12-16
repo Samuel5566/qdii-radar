@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:37:03+08:00",
+  "updated_at": "2026-12-17T02:00:28+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
     "total": 77,
@@ -188,7 +188,7 @@
       "type": "场外",
       "share": "—",
       "channel_note": "公告明确暂停申购",
-      "change": "new"
+      "change": "same"
     },
     {
       "index": "标普500",
@@ -752,7 +752,7 @@
       "type": "场外",
       "share": "I",
       "channel_note": "公告明确暂停申购",
-      "change": "new"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
