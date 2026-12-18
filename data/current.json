@@ -1,35 +1,14 @@
 {
-  "updated_at": "2026-12-18T10:25:24+08:00",
+  "updated_at": "2026-12-18T17:43:11+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
     "total": 77,
     "nasdaq100": 57,
     "sp500": 20,
     "otc_buyable": 25,
-    "changes": 4
+    "changes": 0
   },
-  "changes": [
-    {
-      "code": "017641",
-      "name": "摩根标普500指数(QDII)人民币A",
-      "change": "down"
-    },
-    {
-      "code": "019305",
-      "name": "摩根标普500指数(QDII)人民币C",
-      "change": "status"
-    },
-    {
-      "code": "019172",
-      "name": "摩根纳斯达克100指数(QDII)人民币A",
-      "change": "down"
-    },
-    {
-      "code": "019173",
-      "name": "摩根纳斯达克100指数(QDII)人民币C",
-      "change": "status"
-    }
-  ],
+  "changes": [],
   "funds": [
     {
       "index": "标普500",
@@ -53,7 +32,7 @@
       "type": "场外",
       "share": "A",
       "channel_note": "—",
-      "change": "down"
+      "change": "same"
     },
     {
       "index": "标普500",
@@ -185,7 +164,7 @@
       "type": "场外",
       "share": "C",
       "channel_note": "—",
-      "change": "status"
+      "change": "same"
     },
     {
       "index": "标普500",
@@ -353,7 +332,7 @@
       "type": "场外",
       "share": "A",
       "channel_note": "—",
-      "change": "down"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -689,7 +668,7 @@
       "type": "场外",
       "share": "C",
       "channel_note": "—",
-      "change": "status"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
