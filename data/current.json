@@ -1,14 +1,35 @@
 {
-  "updated_at": "2026-12-18T06:51:29+08:00",
+  "updated_at": "2026-12-18T10:25:24+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
     "total": 77,
     "nasdaq100": 57,
     "sp500": 20,
-    "otc_buyable": 27,
-    "changes": 0
+    "otc_buyable": 25,
+    "changes": 4
   },
-  "changes": [],
+  "changes": [
+    {
+      "code": "017641",
+      "name": "摩根标普500指数(QDII)人民币A",
+      "change": "down"
+    },
+    {
+      "code": "019305",
+      "name": "摩根标普500指数(QDII)人民币C",
+      "change": "status"
+    },
+    {
+      "code": "019172",
+      "name": "摩根纳斯达克100指数(QDII)人民币A",
+      "change": "down"
+    },
+    {
+      "code": "019173",
+      "name": "摩根纳斯达克100指数(QDII)人民币C",
+      "change": "status"
+    }
+  ],
   "funds": [
     {
       "index": "标普500",
@@ -27,24 +48,12 @@
       "code": "017641",
       "name": "摩根标普500指数(QDII)人民币A",
       "status": "限购",
-      "agency": 10,
+      "agency": 1,
       "direct": 0,
       "type": "场外",
       "share": "A",
       "channel_note": "—",
-      "change": "same"
-    },
-    {
-      "index": "标普500",
-      "code": "019305",
-      "name": "摩根标普500指数(QDII)人民币C",
-      "status": "限购",
-      "agency": 10,
-      "direct": 0,
-      "type": "场外",
-      "share": "C",
-      "channel_note": "—",
-      "change": "same"
+      "change": "down"
     },
     {
       "index": "标普500",
@@ -168,6 +177,18 @@
     },
     {
       "index": "标普500",
+      "code": "019305",
+      "name": "摩根标普500指数(QDII)人民币C",
+      "status": "暂停",
+      "agency": 0,
+      "direct": 0,
+      "type": "场外",
+      "share": "C",
+      "channel_note": "—",
+      "change": "status"
+    },
+    {
+      "index": "标普500",
       "code": "022523",
       "name": "天弘标普500发起(QDII-FOF)D",
       "status": "暂停",
@@ -265,7 +286,7 @@
     {
       "index": "纳斯达克100",
       "code": "006479",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+      "name": "广发纳指100ETF联接人民币(QDII)C",
       "status": "限购",
       "agency": 5,
       "direct": 0,
@@ -327,24 +348,12 @@
       "code": "019172",
       "name": "摩根纳斯达克100指数(QDII)人民币A",
       "status": "限购",
-      "agency": 10,
+      "agency": 1,
       "direct": 0,
       "type": "场外",
       "share": "A",
       "channel_note": "—",
-      "change": "same"
-    },
-    {
-      "index": "纳斯达克100",
-      "code": "019173",
-      "name": "摩根纳斯达克100指数(QDII)人民币C",
-      "status": "限购",
-      "agency": 10,
-      "direct": 0,
-      "type": "场外",
-      "share": "C",
-      "channel_note": "—",
-      "change": "same"
+      "change": "down"
     },
     {
       "index": "纳斯达克100",
@@ -505,7 +514,7 @@
     {
       "index": "纳斯达克100",
       "code": "270042",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+      "name": "广发纳指100ETF联接人民币(QDII)A",
       "status": "限购",
       "agency": 5,
       "direct": 0,
@@ -672,6 +681,18 @@
     },
     {
       "index": "纳斯达克100",
+      "code": "019173",
+      "name": "摩根纳斯达克100指数(QDII)人民币C",
+      "status": "暂停",
+      "agency": 0,
+      "direct": 0,
+      "type": "场外",
+      "share": "C",
+      "channel_note": "—",
+      "change": "status"
+    },
+    {
+      "index": "纳斯达克100",
       "code": "019547",
       "name": "招商纳斯达克100ETF发起式联接(QDII)A",
       "status": "暂停",
@@ -769,7 +790,7 @@
     {
       "index": "纳斯达克100",
       "code": "030959",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)T",
+      "name": "广发纳指100ETF联接(QDII)人民币T",
       "status": "暂停",
       "agency": 0,
       "direct": 0,
