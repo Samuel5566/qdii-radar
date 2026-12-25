@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:30:59+08:00",
+  "updated_at": "2026-12-25T14:12:43+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
     "total": 79,
@@ -235,7 +235,7 @@
       "direct": 0,
       "type": "场内ETF",
       "share": "ETF",
-      "channel_note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎",
+      "channel_note": "节假日限期暂停，2026-12-25起至2026-12-28",
       "change": "same"
     },
     {
@@ -835,7 +835,7 @@
       "direct": 0,
       "type": "场内ETF",
       "share": "ETF",
-      "channel_note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎",
+      "channel_note": "节假日限期暂停，2026-12-25起至2026-12-28",
       "change": "same"
     },
     {
@@ -895,7 +895,7 @@
       "direct": 0,
       "type": "场内ETF",
       "share": "ETF",
-      "channel_note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎",
+      "channel_note": "节假日限期暂停，2026-12-25起至2026-12-28",
       "change": "same"
     },
     {
@@ -931,7 +931,7 @@
       "direct": 0,
       "type": "场内ETF",
       "share": "ETF",
-      "channel_note": "节假日暂停期已满，公告明示2026-11-27起恢复申赎",
+      "channel_note": "节假日限期暂停，2026-12-25起至2026-12-28",
       "change": "same"
     },
     {
