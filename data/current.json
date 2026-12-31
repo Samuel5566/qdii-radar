@@ -1,40 +1,14 @@
 {
-  "updated_at": "2026-12-31T10:48:28+08:00",
+  "updated_at": "2026-12-31T19:07:29+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
     "total": 80,
     "nasdaq100": 59,
     "sp500": 21,
     "otc_buyable": 24,
-    "changes": 5
+    "changes": 0
   },
-  "changes": [
-    {
-      "code": "016452",
-      "name": "南方纳斯达克100指数发起(QDII)A",
-      "change": "down"
-    },
-    {
-      "code": "016453",
-      "name": "南方纳斯达克100指数发起(QDII)C",
-      "change": "down"
-    },
-    {
-      "code": "021000",
-      "name": "南方纳斯达克100指数发起(QDII)I",
-      "change": "down"
-    },
-    {
-      "code": "019736",
-      "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-      "change": "status"
-    },
-    {
-      "code": "019737",
-      "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-      "change": "status"
-    }
-  ],
+  "changes": [],
   "funds": [
     {
       "index": "标普500",
@@ -346,7 +320,7 @@
       "type": "场外",
       "share": "A",
       "channel_note": "—",
-      "change": "down"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -358,7 +332,7 @@
       "type": "场外",
       "share": "C",
       "channel_note": "—",
-      "change": "down"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -430,7 +404,7 @@
       "type": "场外",
       "share": "I",
       "channel_note": "仅南方基金直销(APP/官网)，代销无此额度。依据原人工渠道核验及用户2026-10-15再次确认。",
-      "change": "down"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -490,7 +464,7 @@
       "type": "场外",
       "share": "I",
       "channel_note": "—",
-      "change": "new"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -730,7 +704,7 @@
       "type": "场外",
       "share": "A",
       "channel_note": "公告明确暂停申购",
-      "change": "status"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
@@ -742,7 +716,7 @@
       "type": "场外",
       "share": "C",
       "channel_note": "公告明确暂停申购",
-      "change": "status"
+      "change": "same"
     },
     {
       "index": "纳斯达克100",
