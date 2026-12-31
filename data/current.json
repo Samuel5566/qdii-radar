@@ -1,14 +1,40 @@
 {
-  "updated_at": "2026-12-31T06:13:09+08:00",
+  "updated_at": "2026-12-31T10:48:28+08:00",
   "source": "https://anxinletech.com/instrument-qdii.html",
   "summary": {
-    "total": 79,
-    "nasdaq100": 58,
+    "total": 80,
+    "nasdaq100": 59,
     "sp500": 21,
-    "otc_buyable": 25,
-    "changes": 0
+    "otc_buyable": 24,
+    "changes": 5
   },
-  "changes": [],
+  "changes": [
+    {
+      "code": "016452",
+      "name": "南方纳斯达克100指数发起(QDII)A",
+      "change": "down"
+    },
+    {
+      "code": "016453",
+      "name": "南方纳斯达克100指数发起(QDII)C",
+      "change": "down"
+    },
+    {
+      "code": "021000",
+      "name": "南方纳斯达克100指数发起(QDII)I",
+      "change": "down"
+    },
+    {
+      "code": "019736",
+      "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
+      "change": "status"
+    },
+    {
+      "code": "019737",
+      "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
+      "change": "status"
+    }
+  ],
   "funds": [
     {
       "index": "标普500",
@@ -315,24 +341,24 @@
       "code": "016452",
       "name": "南方纳斯达克100指数发起(QDII)A",
       "status": "限购",
-      "agency": 10,
+      "agency": 2,
       "direct": 0,
       "type": "场外",
       "share": "A",
       "channel_note": "—",
-      "change": "same"
+      "change": "down"
     },
     {
       "index": "纳斯达克100",
       "code": "016453",
       "name": "南方纳斯达克100指数发起(QDII)C",
       "status": "限购",
-      "agency": 10,
+      "agency": 2,
       "direct": 0,
       "type": "场外",
       "share": "C",
       "channel_note": "—",
-      "change": "same"
+      "change": "down"
     },
     {
       "index": "纳斯达克100",
@@ -396,39 +422,15 @@
     },
     {
       "index": "纳斯达克100",
-      "code": "019736",
-      "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-      "status": "限购",
-      "agency": 10,
-      "direct": 0,
-      "type": "场外",
-      "share": "A",
-      "channel_note": "—",
-      "change": "same"
-    },
-    {
-      "index": "纳斯达克100",
-      "code": "019737",
-      "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-      "status": "限购",
-      "agency": 10,
-      "direct": 0,
-      "type": "场外",
-      "share": "C",
-      "channel_note": "—",
-      "change": "same"
-    },
-    {
-      "index": "纳斯达克100",
       "code": "021000",
       "name": "南方纳斯达克100指数发起(QDII)I",
       "status": "限购",
       "agency": 0,
-      "direct": 200,
+      "direct": 40,
       "type": "场外",
       "share": "I",
-      "channel_note": "仅南方基金直销(APP/官网)，代销无此额度；直销200元。依据原人工渠道核验及用户2026-10-15再次确认。",
-      "change": "same"
+      "channel_note": "仅南方基金直销(APP/官网)，代销无此额度。依据原人工渠道核验及用户2026-10-15再次确认。",
+      "change": "down"
     },
     {
       "index": "纳斯达克100",
@@ -477,6 +479,18 @@
       "share": "I",
       "channel_note": "代销（第三方平台）10元；建信直销（官网/APP）50元",
       "change": "same"
+    },
+    {
+      "index": "纳斯达克100",
+      "code": "032025",
+      "name": "南方纳斯达克100指数发起(QDII)T",
+      "status": "限购",
+      "agency": 2,
+      "direct": 0,
+      "type": "场外",
+      "share": "I",
+      "channel_note": "—",
+      "change": "new"
     },
     {
       "index": "纳斯达克100",
@@ -705,6 +719,30 @@
       "share": "C",
       "channel_note": "公告明确暂停申购",
       "change": "same"
+    },
+    {
+      "index": "纳斯达克100",
+      "code": "019736",
+      "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
+      "status": "暂停",
+      "agency": 0,
+      "direct": 0,
+      "type": "场外",
+      "share": "A",
+      "channel_note": "公告明确暂停申购",
+      "change": "status"
+    },
+    {
+      "index": "纳斯达克100",
+      "code": "019737",
+      "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
+      "status": "暂停",
+      "agency": 0,
+      "direct": 0,
+      "type": "场外",
+      "share": "C",
+      "channel_note": "公告明确暂停申购",
+      "change": "status"
     },
     {
       "index": "纳斯达克100",
